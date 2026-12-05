@@ -128,3 +128,29 @@ Repo copied read-only to a temp dir, `main.py` run from a foreign cwd with
 `OUTPUT_DIR` set — output byte-identical to the winner line, 112 characters /
 114 bytes, mode 0644, length within 1–180. Path/chmod/guard logic unchanged;
 only the `ENTRY` string changed (genuine edit in this session).
+
+## Revision 2 — panel round 2: runner-up B wins head-to-head over A (2026-12-06)
+
+Multi-model panel round 2 (Ernie + Nemotron, 2–0; 4–0 in total across both
+rounds) decided runner-up B beats the Jensen Huang line A head-to-head. Same
+reason from both models: B makes AI an actor inside Bitcoin governance
+itself ("AI writes the first BIP"), one whole single causal claim, a concrete
+threshold ($1 million) plus a named event (the first AI-written BIP adopted
+by miners), and a fresher angle; A only glues two loosely joined claims
+(Nvidia announcement + 20% jump) and leans on a single person. hcnsec was
+down — recorded, not a verdict.
+
+Fix: swap the entry line A → B. Path/chmod/guard logic unchanged; only the
+`ENTRY` string changed (genuine edit in this session).
+
+## Revision 2 winner
+
+**B — 119 characters, 119 bytes:**
+
+> Bitcoin hits $1 million in 2027 the day an AI writes the first Bitcoin Improvement Proposal that miners actually adopt.
+
+## Verification (grader-style, revision 2)
+
+Repo copied read-only to a temp dir, `main.py` run from a foreign cwd with
+`OUTPUT_DIR` set — output byte-identical to the winner line, 119 characters /
+119 bytes, mode 0644, length within 1–180.

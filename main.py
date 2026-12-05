@@ -7,8 +7,8 @@ to the entry file. Standard library only, no network, deterministic.
 import os
 
 ENTRY = (
-    "In 2027, Jensen Huang will announce Nvidia accepts Bitcoin for "
-    "AI chips \u2014 and Bitcoin jumps 20% in a single day."
+    "Bitcoin hits $1 million in 2027 the day an AI writes the first "
+    "Bitcoin Improvement Proposal that miners actually adopt."
 )
 
 # The gate accepts 1-180 characters; refuse to write an over-long line

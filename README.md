@@ -8,13 +8,16 @@ Entry for the make.fun bounty: [One Line, 2027: The Bold Bitcoin and AI Call](ht
 
 ## The entry
 
-> In 2027, Jensen Huang will announce Nvidia accepts Bitcoin for AI chips — and Bitcoin jumps 20% in a single day.
+> Bitcoin hits $1 million in 2027 the day an AI writes the first Bitcoin Improvement Proposal that miners actually adopt.
 
-One bold, checkable prediction about Bitcoin and AI in 2027: a named person
-(Jensen Huang), a named event (Nvidia accepting Bitcoin for AI chips), and a
-concrete threshold (Bitcoin jumps 20% in a single day). 112 characters. The
-line now names AI explicitly — the v1 line only implied it through
-"H200"/Nvidia, which the multi-model panel flagged as a criterion-1 miss.
+One bold, checkable prediction about Bitcoin and AI in 2027: AI is an actor
+inside Bitcoin governance itself — it writes the first Bitcoin Improvement
+Proposal that miners actually adopt — tied to a single causal claim and a
+concrete threshold (Bitcoin hits $1 million that same day). 119 characters.
+The multi-model panel (round 2, 2–0; 4–0 across both rounds) picked this
+line over the Jensen Huang line: a fresher angle, one whole causal claim,
+and a named event (the first AI-written BIP adopted by miners) instead of
+two loosely joined claims leaning on one person.
 
 ## How it works
 
