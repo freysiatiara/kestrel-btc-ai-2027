@@ -85,3 +85,46 @@ Run 2 (after revision): same grader-style run — output byte-identical to the
 winner line, 114 characters / 116 bytes, mode 0644. README re-checked: bounty
 link + all 3 live badges present. LICENSE carries the SPDX-License-Identifier
 line.
+
+## Revision 1 — panel feedback: v1 never says "AI" (2026-12-06)
+
+Multi-model panel (Ernie + Nemotron, 2–0) rejected v1 (KEEP): the v1 line
+never contains the word "AI" — judge criterion #1 (Bitcoin + AI + 2027
+together) fails; "H200"/Nvidia only implies AI. Both models judged
+runner-up B the head-to-head winner over v1 on that single concrete ground.
+hcnsec was down (400/422 on 3 models) — recorded, not a verdict.
+
+Fix: keep the v1 skeleton (Jensen Huang + Nvidia accepts Bitcoin + 20%
+single-day jump) and name AI explicitly. Three new variants, all ≤180
+characters, one line, Bitcoin + AI + 2027:
+
+- A (112) In 2027, Jensen Huang will announce Nvidia accepts Bitcoin for AI chips — and Bitcoin jumps 20% in a single day.
+- B (125) In 2027, Jensen Huang will announce Nvidia accepts Bitcoin for its AI supercomputers — and Bitcoin jumps 20% in a single day.
+- C (117) In 2027, Jensen Huang will announce Nvidia accepts Bitcoin to buy AI compute — and Bitcoin jumps 20% in a single day.
+
+## Revision 1 pairwise path (king-of-the-hill, criteria 1–5, no panel /50)
+
+- A vs B-runner-up (#4, 119) → A wins. Named person + named company/event +
+  20% single-day move, all tightly checkable; #4's $1 million is bolder but
+  its BIP-adoption beat is fuzzy (what counts as "miners actually adopt" is
+  hard to verify) and $1 million in 2027 is less plausible on second reading
+  (criteria 3 and 5). A now satisfies criterion 1 fully with explicit "AI".
+- A vs B-variant (125) → A wins. "AI chips" is tighter and the natural phrase
+  for Nvidia's H200-class hardware; "AI supercomputers" is longer and a
+  vaguer product category for a payment announcement (criterion 4).
+- A vs C (117) → A wins. "AI chips" is a concrete product category; "to buy
+  AI compute" is vaguer — compute could be cloud rental, less checkable as
+  an announcement (criterion 3).
+
+## Revision 1 winner
+
+**A — 112 characters, 114 bytes:**
+
+> In 2027, Jensen Huang will announce Nvidia accepts Bitcoin for AI chips — and Bitcoin jumps 20% in a single day.
+
+## Verification (grader-style, revision 1)
+
+Repo copied read-only to a temp dir, `main.py` run from a foreign cwd with
+`OUTPUT_DIR` set — output byte-identical to the winner line, 112 characters /
+114 bytes, mode 0644, length within 1–180. Path/chmod/guard logic unchanged;
+only the `ENTRY` string changed (genuine edit in this session).

@@ -8,7 +8,7 @@ import os
 
 ENTRY = (
     "In 2027, Jensen Huang will announce Nvidia accepts Bitcoin for "
-    "H200 chips \u2014 and Bitcoin jumps 20% in a single day."
+    "AI chips \u2014 and Bitcoin jumps 20% in a single day."
 )
 
 # The gate accepts 1-180 characters; refuse to write an over-long line

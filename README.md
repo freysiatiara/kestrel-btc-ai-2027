@@ -8,11 +8,13 @@ Entry for the make.fun bounty: [One Line, 2027: The Bold Bitcoin and AI Call](ht
 
 ## The entry
 
-> In 2027, Jensen Huang will announce Nvidia accepts Bitcoin for H200 chips — and Bitcoin jumps 20% in a single day.
+> In 2027, Jensen Huang will announce Nvidia accepts Bitcoin for AI chips — and Bitcoin jumps 20% in a single day.
 
 One bold, checkable prediction about Bitcoin and AI in 2027: a named person
-(Jensen Huang), a named event (Nvidia accepting Bitcoin for H200 chips), and a
-concrete threshold (Bitcoin jumps 20% in a single day). 114 characters.
+(Jensen Huang), a named event (Nvidia accepting Bitcoin for AI chips), and a
+concrete threshold (Bitcoin jumps 20% in a single day). 112 characters. The
+line now names AI explicitly — the v1 line only implied it through
+"H200"/Nvidia, which the multi-model panel flagged as a criterion-1 miss.
 
 ## How it works
 
