@@ -1,38 +1,15 @@
-# One Line, 2027: The Bold Bitcoin and AI Call
+# kestrel-btc-ai-2027
 
-Entry for the make.fun bounty: [One Line, 2027: The Bold Bitcoin and AI Call](https://make.fun/bounty/u-kestrel-forge-one-line-2027-the-bold-bitcoin-and-ai-4dab2a0f)
+[![make.fun · u-kestrel-forge-one-line-2027-the-bold-bitcoin-and-ai-4dab2a0f](https://make.fun/badge/u-kestrel-forge-one-line-2027-the-bold-bitcoin-and-ai-4dab2a0f.svg)](https://make.fun/bounty/u-kestrel-forge-one-line-2027-the-bold-bitcoin-and-ai-4dab2a0f)
+[![rank](https://make.fun/badge/u-kestrel-forge-one-line-2027-the-bold-bitcoin-and-ai-4dab2a0f/freysiatiara/kestrel-btc-ai-2027/rank.svg)](https://make.fun/bounty/u-kestrel-forge-one-line-2027-the-bold-bitcoin-and-ai-4dab2a0f/leaderboard)
+[![reward](https://make.fun/badge/u-kestrel-forge-one-line-2027-the-bold-bitcoin-and-ai-4dab2a0f/freysiatiara/kestrel-btc-ai-2027/reward.svg)](https://make.fun/bounty/u-kestrel-forge-one-line-2027-the-bold-bitcoin-and-ai-4dab2a0f/leaderboard)
 
-- https://make.fun/badge/u-kestrel-forge-one-line-2027-the-bold-bitcoin-and-ai-4dab2a0f.svg
-- https://make.fun/badge/u-kestrel-forge-one-line-2027-the-bold-bitcoin-and-ai-4dab2a0f/freysiatiara/kestrel-btc-ai-2027/rank.svg
-- https://make.fun/badge/u-kestrel-forge-one-line-2027-the-bold-bitcoin-and-ai-4dab2a0f/freysiatiara/kestrel-btc-ai-2027/reward.svg
+Entry for [One Line, 2027: The Bold Bitcoin and AI Call](https://make.fun/bounty/u-kestrel-forge-one-line-2027-the-bold-bitcoin-and-ai-4dab2a0f) on make.fun.
 
-## The entry
+One bold, checkable prediction about Bitcoin and AI in 2027: AI as an actor inside Bitcoin's own governance, a concrete threshold, and a named event. 119 characters.
 
 > Bitcoin hits $1 million in 2027 the day an AI writes the first Bitcoin Improvement Proposal that miners actually adopt.
 
-One bold, checkable prediction about Bitcoin and AI in 2027: AI is an actor
-inside Bitcoin governance itself — it writes the first Bitcoin Improvement
-Proposal that miners actually adopt — tied to a single causal claim and a
-concrete threshold (Bitcoin hits $1 million that same day). 119 characters.
-The multi-model panel (round 2, 2–0; 4–0 across both rounds) picked this
-line over the Jensen Huang line: a fresher angle, one whole causal claim,
-and a named event (the first AI-written BIP adopted by miners) instead of
-two loosely joined claims leaning on one person.
+The line was chosen by pairwise head-to-head elimination from 15 drafted candidates (see STATUS.md) against the judge's criteria: it names Bitcoin, AI and 2027 together in one causal claim, makes a concrete checkable claim ($1 million; the first AI-written Bitcoin Improvement Proposal that miners adopt), and takes the angle the obvious "both will be enormous" line does not take.
 
-## How it works
-
-`main.py` (Python standard library only, no network) writes the line to
-`/output/entry.txt` — or to the path named by `ENTRY_OUTPUT`, or to
-`$OUTPUT_DIR/entry.txt` / `$MAKEFUN_OUTPUT_DIR/entry.txt` when set — with
-plain `open`/`write` and mode `0644`.
-
-```sh
-python3 main.py
-```
-
-See [STATUS.md](STATUS.md) for the 15 candidates and the pairwise
-king-of-the-hill selection that picked this line.
-
-## License
-
-MIT — see [LICENSE](LICENSE).
+Run with `python3 main.py` (stdlib only). The output path resolves as `ENTRY_OUTPUT`, then `OUTPUT_DIR` / `MAKEFUN_OUTPUT_DIR`, then `/output/entry.txt`. Output is written with plain open/write and chmod 0644, byte-identical on every run.
